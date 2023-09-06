@@ -11,5 +11,7 @@ Somos GroupTech, nuestro grupo llevará adelante el proyecto “TeMiroApp”con 
 - Maria Fernanda Moreno
 
 El grupo viene trabajando desde el año pasado, aunque con algunos cambios de integrantes, hemos conseguido mantener una línea de trabajo en los desarrollos propuestos (Óptica TeMiro).
+
 Sitio Web publicado (proyecto actual 2023)(http://temiro.mywire.org/)
+
 [Para Profesores](https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK)https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK
