@@ -15,3 +15,5 @@ El grupo viene trabajando desde el año pasado, aunque con algunos cambios de in
 Sitio Web de la Optica Temiro [proyecto 2023](http://temiro.mywire.org/)
 
 Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK?usp=sharing)
+
+[Bocetos Propuestos](https://github.com/marioG130/TeMiroApp/tree/develop/Dise%C3%B1o/0-Bocetos)
