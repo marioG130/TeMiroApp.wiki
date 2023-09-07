@@ -2,7 +2,7 @@
 
 Somos GroupTech, nuestro grupo llevará adelante el proyecto “TeMiroApp” con el objetivo de desarrollar una aplicación móvil para el negocio de la Óptica Temiro. Dicho aplicativo permitirá acceder a los distintos servicios ofrecidos por la óptica de forma rápida y sencilla. Los integrantes del grupo somos:
 
-- Alejandro Prietto
+- Alejandro Prieto
 - Gonzalo Callejas
 - Javier Carranza
 - Mario Guerra 
