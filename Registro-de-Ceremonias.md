@@ -16,6 +16,18 @@
 
 [Sprint 1](https://github.com/marioG130/TeMiroApp/tree/develop/Documentaci%C3%B3n/Sprint%201)
 
+- [Sprint Planning S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/1.%20Sprint%20planning%20S1.md)
+
+- [Daily Scrum Meeting 1 S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/2.%20Daily%20Scrum%20Meeting%201%20S1.md)
+
+- [Daily Scrum Meeting 2 S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/3.%20Daily%20Scrum%20Meeting%202%20S1.md)
+
+- [Daily Scrum Meeting 3 S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/4.%20Daily%20Scrum%20Meeting%203%20S1.md)
+
+- [Daily Scrum Meeting 4 S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/5.%20Daily%20Scrum%20Meeting%204%20S1.md)
+
+- [Daily Scrum Meeting 5 S1](https://github.com/marioG130/TeMiroApp/blob/develop/Documentaci%C3%B3n/Sprint%201/6.%20Daily%20Scrum%20Meeting%205%20S1.md)
+
 <hr>
 
 Sprint 2
