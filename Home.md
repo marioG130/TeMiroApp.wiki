@@ -22,4 +22,4 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 [Bocetos de la App](https://github.com/marioG130/TeMiroApp/tree/develop/Diseño/0-Bocetos) propuestos por el Equipo de Desarrollo.
 
-[Video de navegación de la APP] (https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link)
+[Video de navegación de la APP](https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link).
