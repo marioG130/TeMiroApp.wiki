@@ -7,8 +7,8 @@ Somos GroupTech, nuestro grupo llevará adelante el proyecto “TeMiroApp” con
 - Javier Carranza
 - Mario Guerra 
 - Noelia Acosta
-- Tattiana Urbina
-- Maria Fernanda Moreno
+- Tatiana Urbina
+- María Fernanda Moreno
 
 El grupo viene trabajando desde el año pasado, aunque con algunos cambios de integrantes, hemos conseguido mantener una línea de trabajo en los desarrollos propuestos (Óptica Temiro).
 
@@ -16,8 +16,10 @@ El grupo viene trabajando desde el año pasado, aunque con algunos cambios de in
 
 ## ENLACES
 
-Sitio Web de la Optica Temiro [proyecto 2023](http://temiro.mywire.org/)
+Sitio Web de la Óptica Temiro [proyecto 2023](http://temiro.mywire.org/)
 
 Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK?usp=sharing)
 
 [Bocetos de la App](https://github.com/marioG130/TeMiroApp/tree/develop/Diseño/0-Bocetos) propuestos por el Equipo de Desarrollo.
+
+[Video de navegación de la APP] (https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link)
