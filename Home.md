@@ -24,4 +24,4 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 [Video de navegación de la APP](https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link).
 
-[ANEXO II. (Capturas de las Activitys)] (https://docs.google.com/document/d/1a1qE0bl0AnlCbTgilNDwBwiUQJGwzCdQsksiQMHBA-U/edit?usp=sharing).
+[ANEXO II.Capturas de las Activitys](https://docs.google.com/document/d/1a1qE0bl0AnlCbTgilNDwBwiUQJGwzCdQsksiQMHBA-U/edit?usp=sharing).
