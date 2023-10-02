@@ -18,9 +18,15 @@ El grupo viene trabajando desde el año pasado, aunque con algunos cambios de in
 
 Sitio Web de la Óptica Temiro [proyecto 2023](http://temiro.mywire.org/)
 
-Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK?usp=sharing)
+### SPRINT 0
 
 [Bocetos de la App](https://github.com/marioG130/TeMiroApp/tree/develop/Diseño/0-Bocetos) propuestos por el Equipo de Desarrollo.
+
+### SPRINT 1
+
+Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google.com/drive/folders/1IprHXHbgQJb7RG-4JaJZnsV1QD-sqRyK?usp=sharing)
+
+[README SPRINT 1](https://docs.google.com/document/d/13fmiMQRWoXBFUgApY85dLrEYsiawGcI995hzPPy7k_Y/edit?usp=sharing)
 
 [Video de navegación de la APP](https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link).
 
