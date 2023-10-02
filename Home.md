@@ -28,6 +28,6 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 [README SPRINT 1](https://docs.google.com/document/d/13fmiMQRWoXBFUgApY85dLrEYsiawGcI995hzPPy7k_Y/edit?usp=sharing)
 
-[Video de navegación de la APP](https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link).
+[Video de navegación de la APP](https://drive.google.com/file/d/1mR56a1B__JINGKGnDGcJWCAS1hZK45V_/view?usp=drive_link)
 
-[ANEXO II.Capturas de las Activitys](https://docs.google.com/document/d/1u4gE3be0Wy4eacxPq9OowT2pFQ1xXKTn/edit?usp=sharing&ouid=112964696697715374029&rtpof=true&sd=true).
+[ANEXO II - Capturas de las Activitys](https://docs.google.com/document/d/1u4gE3be0Wy4eacxPq9OowT2pFQ1xXKTn/edit?usp=sharing&ouid=112964696697715374029&rtpof=true&sd=true)
