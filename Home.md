@@ -34,4 +34,4 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 ### SPRINT 2
 
-TESTING: Video https://drive.google.com/file/d/12aTsKzOWJARwtF2fT-IueUi6bqViJJpV/view?usp=drive_link
+[TESTING: Video de prueba](https://drive.google.com/file/d/12aTsKzOWJARwtF2fT-IueUi6bqViJJpV/view?usp=sharing)
