@@ -37,6 +37,6 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 [README SPRINT 2](https://docs.google.com/document/d/1LQfXGeKoN7wJ8GmtcInKbUqIXLxHao6zpIkWtfMpqCw/edit?usp=sharing)
 
-[TESTING: Video de prueba](https://drive.google.com/file/d/12aTsKzOWJARwtF2fT-IueUi6bqViJJpV/view?usp=sharing)
+[TESTING: Automatización con Selenium IDE](https://drive.google.com/file/d/12aTsKzOWJARwtF2fT-IueUi6bqViJJpV/view?usp=sharing)
 
 [Video: Demostración grupal de las funcionalidades de la aplicación.](https://drive.google.com/file/d/1tpIfaKzKloNPl-rc1d6SY0w_XaHgUDhv/view?usp=sharing)
