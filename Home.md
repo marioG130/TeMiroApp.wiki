@@ -39,4 +39,6 @@ Documentos compartidos en GDrive [para Profesores del ISPC](https://drive.google
 
 [TESTING: Automatización con Selenium IDE](https://drive.google.com/file/d/12aTsKzOWJARwtF2fT-IueUi6bqViJJpV/view?usp=sharing)
 
+[TESTING: Video  Accesibilidad.](https://drive.google.com/file/d/1zDR7WQ4m3kOkutLHUil3ykbjTius4rWU/view?usp=drive_link)
+
 [Video: Demostración grupal de las funcionalidades de la aplicación.](https://drive.google.com/file/d/1tpIfaKzKloNPl-rc1d6SY0w_XaHgUDhv/view?usp=sharing)
